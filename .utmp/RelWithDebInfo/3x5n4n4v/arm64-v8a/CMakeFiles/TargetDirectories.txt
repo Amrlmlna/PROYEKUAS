@@ -1,0 +1,5 @@
+D:/KULIAH/MATKUL/ARVR/GACOW/.utmp/RelWithDebInfo/3x5n4n4v/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/KULIAH/MATKUL/ARVR/GACOW/.utmp/RelWithDebInfo/3x5n4n4v/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/KULIAH/MATKUL/ARVR/GACOW/.utmp/RelWithDebInfo/3x5n4n4v/arm64-v8a/GameActivity/CMakeFiles/game.dir
+D:/KULIAH/MATKUL/ARVR/GACOW/.utmp/RelWithDebInfo/3x5n4n4v/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+D:/KULIAH/MATKUL/ARVR/GACOW/.utmp/RelWithDebInfo/3x5n4n4v/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
